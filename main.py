@@ -1,3 +1,5 @@
+# Rebuild entry: a black cat with a smug alibi, thread still on its paw,
+# beside a cream sofa with a cat-shaped hole torn through the cushion.
 import os
 import shutil
 
